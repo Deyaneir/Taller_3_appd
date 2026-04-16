@@ -1,0 +1,9 @@
+package entidades;
+
+import javafx.application.Application;
+
+public class Main {
+    public static void main(String[] args) {
+        Application.launch(Ventana.class, args);
+    }
+}
